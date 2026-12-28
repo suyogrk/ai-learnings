@@ -1,0 +1,2 @@
+tokenizers<1
+matplotlib
