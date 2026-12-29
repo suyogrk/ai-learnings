@@ -1,6 +1,6 @@
 # Understanding tokenization: build your own tokenizer
 
-A hands-on companion notebook for the article **Tokens: How AI Understands the World** on [Full Stack Hub](https://fullstackhub.substack.com/).
+A hands-on companion notebook for the article [**Tokens: How AI Understands the World**](https://fullstackhub.substack.com/p/tokens-how-ai-understands-the-world) on Full Stack Hub.
 
 [`tokenizer_walkthrough.ipynb`](tokenizer_walkthrough.ipynb) walks through every step:
 
